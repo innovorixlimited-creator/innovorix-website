@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Innovorix Limited — Resonating Technology | Growth Agency for SMEs</title>
+  <meta name="description" content="Innovorix Limited is a results-driven growth agency helping SMEs get more customers, sales and growth through digital marketing, advertising, branding and technology." />
+  <meta name="keywords" content="digital marketing agency Lagos, SME growth agency Nigeria, web development Lagos, branding agency Nigeria, OOH advertising Nigeria, IT automation Nigeria" />
+  <meta property="og:title" content="Innovorix Limited — Resonating Technology" />
+  <meta property="og:description" content="Your results-driven growth partner for SMEs in Nigeria and beyond." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR
+============================================================ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">
+        <img src="innovorix logo.png" alt="Innovorix Limited Logo" onerror="this.style.display='none'" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li class="nav-dropdown">
+          <a href="#services">Services <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="digital-marketing.html"><i class="fas fa-bullhorn"></i> Digital Marketing</a>
+            <a href="ooh-advertising.html"><i class="fas fa-broadcast-tower"></i> OOH Advertising</a>
+            <a href="tv-radio-campaigns.html"><i class="fas fa-tv"></i> TV &amp; Radio Campaigns</a>
+            <a href="web-app-development.html"><i class="fas fa-code"></i> Web &amp; App Development</a>
+            <a href="branding-creative-design.html"><i class="fas fa-paint-brush"></i> Branding &amp; Creative Design</a>
+            <a href="it-solutions-automation.html"><i class="fas fa-cogs"></i> IT Solutions &amp; Automation</a>
+          </div>
+        </li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="https://wa.me/2347026650078" target="_blank" rel="noopener" class="btn btn-primary nav-cta">
+        <i class="fab fa-whatsapp"></i> Free Consultation
+      </a>
+      <div class="hamburger" id="hamburger" aria-label="Toggle Menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html" onclick="closeMobileNav()">Home</a>
+      <a href="#about" onclick="closeMobileNav()">About</a>
+      <div class="mobile-services-title">Our Services</div>
+      <a href="digital-marketing.html" class="mobile-service-link" onclick="closeMobileNav()"><i class="fas fa-bullhorn" style="color:var(--cyan);margin-right:8px;width:16px;"></i> Digital Marketing</a>
+      <a href="ooh-advertising.html" class="mobile-service-link" onclick="closeMobileNav()"><i class="fas fa-broadcast-tower" style="color:var(--cyan);margin-right:8px;width:16px;"></i> OOH Advertising</a>
+      <a href="tv-radio-campaigns.html" class="mobile-service-link" onclick="closeMobileNav()"><i class="fas fa-tv" style="color:var(--cyan);margin-right:8px;width:16px;"></i> TV &amp; Radio Campaigns</a>
+      <a href="web-app-development.html" class="mobile-service-link" onclick="closeMobileNav()"><i class="fas fa-code" style="color:var(--cyan);margin-right:8px;width:16px;"></i> Web &amp; App Development</a>
+      <a href="branding-creative-design.html" class="mobile-service-link" onclick="closeMobileNav()"><i class="fas fa-paint-brush" style="color:var(--cyan);margin-right:8px;width:16px;"></i> Branding &amp; Creative Design</a>
+      <a href="it-solutions-automation.html" class="mobile-service-link" onclick="closeMobileNav()"><i class="fas fa-cogs" style="color:var(--cyan);margin-right:8px;width:16px;"></i> IT Solutions &amp; Automation</a>
+      <a href="#process" onclick="closeMobileNav()">Process</a>
+      <a href="#contact" onclick="closeMobileNav()">Contact</a>
+      <a href="https://wa.me/2347026650078" target="_blank" rel="noopener" class="btn btn-primary" onclick="closeMobileNav()">
+        <i class="fab fa-whatsapp"></i> Free Consultation
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================================================
+     HERO
+============================================================ -->
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-grid-overlay"></div>
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge fade-in">Growth Agency for SMEs</div>
+      <h1 class="hero-h1 fade-in delay-1">
+        We Help SMEs Get<br />
+        <span class="highlight">More Customers, More Sales</span><br />
+        &amp; More Growth
+      </h1>
+      <p class="hero-sub fade-in delay-2">
+        Innovorix Limited is your results-driven growth partner combining digital marketing, advertising, technology and automation to scale your business.
+      </p>
+      <p class="hero-tagline fade-in delay-3">
+        <span id="typed-text"></span><span class="cursor"></span>
+      </p>
+      <div class="hero-btns fade-in delay-4">
+        <a href="https://wa.me/2347026650078" target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fab fa-whatsapp"></i> Get Free Consultation
+        </a>
+        <a href="#services" class="btn btn-outline">
+          <i class="fas fa-arrow-down"></i> Explore Our Services
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <i class="fas fa-chevron-down"></i>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROBLEM SECTION
+============================================================ -->
+<section id="problem">
+  <div class="container">
+    <div class="problem-header fade-in">
+      <span class="section-label">Sound Familiar?</span>
+      <h2 class="section-title">Does This Sound Like You?</h2>
+      <p class="section-sub" style="margin:0 auto 0;">Every struggling SME faces these challenges. You're not alone and there's a solution.</p>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-card fade-in delay-1">
+        <div class="problem-icon"><i class="fas fa-user-slash"></i></div>
+        <div>
+          <h4>Struggling to Get New Customers?</h4>
+          <p>Your product is great but no one knows about it. Growth feels stagnant and frustrating.</p>
+        </div>
+      </div>
+      <div class="problem-card fade-in delay-2">
+        <div class="problem-icon"><i class="fas fa-money-bill-wave"></i></div>
+        <div>
+          <h4>Spending on Ads With Zero Results?</h4>
+          <p>You've tried boosting posts and running ads, but can't see where your money is going.</p>
+        </div>
+      </div>
+      <div class="problem-card fade-in delay-3">
+        <div class="problem-icon"><i class="fas fa-eye-slash"></i></div>
+        <div>
+          <h4>Your Business Isn't Visible Enough?</h4>
+          <p>Competitors are everywhere online while your brand remains invisible to potential buyers.</p>
+        </div>
+      </div>
+      <div class="problem-card fade-in delay-1">
+        <div class="problem-icon"><i class="fas fa-clock"></i></div>
+        <div>
+          <h4>No Time to Manage Marketing?</h4>
+          <p>Running a business leaves no time for consistent content, campaigns or strategy.</p>
+        </div>
+      </div>
+      <div class="problem-card fade-in delay-2">
+        <div class="problem-icon"><i class="fas fa-chart-line"></i></div>
+        <div>
+          <h4>Wasting Budget With No Clear ROI?</h4>
+          <p>Marketing spend feels like a black hole with no measurable returns or accountability.</p>
+        </div>
+      </div>
+      <div class="problem-card fade-in delay-3">
+        <div class="problem-icon"><i class="fas fa-laptop-code"></i></div>
+        <div>
+          <h4>Missing Out on Digital Opportunities?</h4>
+          <p>The digital landscape is moving fast and your business is being left behind.</p>
+        </div>
+      </div>
+    </div>
+    <div class="problem-cta-line fade-in">
+      If any of these sound familiar <span>Innovorix is built for you.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT SECTION
+============================================================ -->
+<section id="about">
+  <div class="container">
+    <!-- Who We Are -->
+    <div class="about-grid">
+      <div class="about-text fade-left">
+        <span class="section-label">Who We Are</span>
+        <h2 class="section-title">Your Growth Partner,<br /><span class="cyan-text">Not Just a Service Provider</span></h2>
+        <p>Innovorix Limited is a results-driven growth agency dedicated to scaling Small and Medium-sized Businesses through strategic digital solutions, advertising, and technology. We don't just deliver services we deliver measurable business transformation.</p>
+        <p>Our team combines expertise across digital marketing, out-of-home advertising, traditional media, web and app development, creative design, and IT automation to give your business a comprehensive competitive edge.</p>
+        <p>We measure our success by your growth in leads generated, visibility gained, and revenue increased. Every strategy we build is custom-designed for your business objectives.</p>
+        <a href="https://wa.me/2347026650078" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:10px;">
+          <i class="fab fa-whatsapp"></i> Let's Talk Growth
+        </a>
+      </div>
+      <div class="about-img-wrap fade-right">
+        <img
+          src="/Sectors.jpeg"
+          alt="Innovorix Limited — Company Overview"
+          onerror="this.outerHTML='<div class=\'about-img-placeholder\'><i class=\'fas fa-sitemap\'></i><p>Innovorix Limited<br/>Company Structure &amp; Services</p></div>'"
+        />
+      </div>
+    </div>
+
+    <!-- Mission & Vision -->
+    <div style="text-align:center; margin-bottom:40px;" class="fade-in">
+      <span class="section-label">Our Foundation</span>
+      <h2 class="section-title">Mission &amp; Vision</h2>
+    </div>
+    <div class="mission-vision-grid">
+      <div class="mv-card fade-in delay-1">
+        <div class="mv-card-icon"><i class="fas fa-bullseye"></i></div>
+        <h3>Our Mission</h3>
+        <p>To empower small and medium-sized businesses with innovative digital solutions, strategic marketing, and technology-driven systems that generate measurable growth, increase visibility, and drive consistent revenue.</p>
+      </div>
+      <div class="mv-card fade-in delay-2">
+        <div class="mv-card-icon"><i class="fas fa-eye"></i></div>
+        <h3>Our Vision</h3>
+        <p>To become Africa's leading growth partner for SMEs, recognized for transforming businesses through data-driven strategies, innovation, and impactful results.</p>
+      </div>
+    </div>
+
+    <!-- Core Values — 5 values -->
+    <div style="text-align:center; margin-bottom:40px;" class="fade-in">
+      <span class="section-label">What Drives Us</span>
+      <h2 class="section-title">Our Core Values</h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-card fade-in delay-1">
+        <div class="v-icon"><i class="fas fa-lightbulb"></i></div>
+        <h4>Innovation</h4>
+        <p>We embrace creativity and technology to develop smart solutions that give our clients a competitive edge.</p>
+      </div>
+      <div class="value-card fade-in delay-2">
+        <div class="v-icon"><i class="fas fa-chart-bar"></i></div>
+        <h4>Results-Driven</h4>
+        <p>We focus on outcomes, not just activities every strategy is designed to deliver measurable growth and ROI.</p>
+      </div>
+      <div class="value-card fade-in delay-3">
+        <div class="v-icon"><i class="fas fa-star"></i></div>
+        <h4>Excellence</h4>
+        <p>We maintain the highest standards in execution, ensuring quality, professionalism, and attention to detail.</p>
+      </div>
+      <div class="value-card fade-in delay-4">
+        <div class="v-icon"><i class="fas fa-handshake"></i></div>
+        <h4>Trust</h4>
+        <p>We build long-term relationships through transparency, integrity, and consistent delivery.</p>
+      </div>
+      <div class="value-card fade-in delay-5">
+        <div class="v-icon"><i class="fas fa-rocket"></i></div>
+        <h4>Transformation</h4>
+        <p>We are committed to helping businesses evolve, scale, and succeed in a rapidly changing digital world.</p>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-row fade-in" style="margin-top:50px;">
+      <div class="stat-item">
+        <span class="stat-num" data-target="500" data-suffix="+">0</span>
+        <span class="stat-label">SMEs Served</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="6" data-suffix="">0</span>
+        <span class="stat-label">Core Services</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="3" data-suffix="">0</span>
+        <span class="stat-label">Divisions</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="100" data-suffix="%">0</span>
+        <span class="stat-label">Growth-Focused</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES SECTION
+============================================================ -->
+<section id="services">
+  <div class="container">
+    <div class="services-header fade-in" style="margin-bottom:50px;">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-title">Everything Your Business<br />Needs to <span class="cyan-text glow">Grow</span></h2>
+      <p class="section-sub" style="margin:0 auto;">Outcome-based services built around your business results not just deliverables.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-in delay-1">
+        <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+        <h3>Digital Marketing</h3>
+        <p>Strategic social media marketing, search engine marketing, Google Ads, and conversion-focused content that drives qualified leads to your business.</p>
+        <div class="service-card-footer">
+          <span class="service-tag">More Leads</span>
+          <a href="/digital-marketing.html" class="service-learn-btn"><i class="fas fa-arrow-right"></i> Explore Service</a>
+        </div>
+      </div>
+      <div class="service-card fade-in delay-2">
+        <div class="service-icon"><i class="fas fa-broadcast-tower"></i></div>
+        <h3>OOH Advertising</h3>
+        <p>High-impact billboard advertising, LED display campaigns, and strategic location planning to maximise your brand's physical presence and visibility.</p>
+        <div class="service-card-footer">
+          <span class="service-tag">Mass Visibility</span>
+          <a href="/ooh-advertising.html" class="service-learn-btn"><i class="fas fa-arrow-right"></i> Explore Service</a>
+        </div>
+      </div>
+      <div class="service-card fade-in delay-3">
+        <div class="service-icon"><i class="fas fa-tv"></i></div>
+        <h3>TV &amp; Radio Campaigns</h3>
+        <p>Full-service traditional media campaigns including media buying, strategic campaign planning, and production support for radio and television.</p>
+        <div class="service-card-footer">
+          <span class="service-tag">Brand Awareness</span>
+          <a href="/tv-radio-campaigns.html" class="service-learn-btn"><i class="fas fa-arrow-right"></i> Explore Service</a>
+        </div>
+      </div>
+      <div class="service-card fade-in delay-1">
+        <div class="service-icon"><i class="fas fa-code"></i></div>
+        <h3>Web &amp; App Development</h3>
+        <p>High-converting websites and mobile applications with UI/UX optimised for sales built to turn visitors into paying customers.</p>
+        <div class="service-card-footer">
+          <span class="service-tag">Boost Sales</span>
+          <a href="/web-app-development.html" class="service-learn-btn"><i class="fas fa-arrow-right"></i> Explore Service</a>
+        </div>
+      </div>
+      <div class="service-card fade-in delay-2">
+        <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+        <h3>Branding &amp; Creative Design</h3>
+        <p>Comprehensive brand identity systems, logo design, and conversion-focused marketing creatives that build trust and command attention.</p>
+        <div class="service-card-footer">
+          <span class="service-tag">Build Trust</span>
+          <a href="/branding-creative-design.html" class="service-learn-btn"><i class="fas fa-arrow-right"></i> Explore Service</a>
+        </div>
+      </div>
+      <div class="service-card fade-in delay-3">
+        <div class="service-icon"><i class="fas fa-cogs"></i></div>
+        <h3>IT Solutions &amp; Automation</h3>
+        <p>Business process automation, CRM and system integration, and workflow optimisation that increases efficiency and enables you to scale faster.</p>
+        <div class="service-card-footer">
+          <span class="service-tag">Scale Efficiently</span>
+          <a href="/it-solutions-automation.html" class="service-learn-btn"><i class="fas fa-arrow-right"></i> Explore Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     THREE DIVISIONS
+============================================================ -->
+<section id="divisions">
+  <div class="container">
+    <div class="divisions-header fade-in">
+      <span class="section-label">Our Structure</span>
+      <h2 class="section-title">Three Powerful Divisions,<br /><span class="cyan-text">One Growth Mission</span></h2>
+      <p class="section-sub" style="margin:0 auto 50px;">Each division is purpose-built to deliver specialised expertise while working seamlessly as one integrated growth engine.</p>
+    </div>
+    <div class="divisions-grid">
+      <div class="division-card fade-in delay-1">
+        <span class="division-badge">Division 01</span>
+        <div class="division-d-icon"><i class="fas fa-satellite-dish"></i></div>
+        <h3>Innovorix Media</h3>
+        <div class="div-sub">Visibility &amp; Reach</div>
+        <ul>
+          <li>OOH Advertising &amp; Billboards</li>
+          <li>TV &amp; Radio Campaigns</li>
+          <li>Digital Ads &amp; Paid Media</li>
+          <li>Strategic Media Buying</li>
+        </ul>
+      </div>
+      <div class="division-card fade-in delay-2">
+        <span class="division-badge">Division 02</span>
+        <div class="division-d-icon"><i class="fas fa-comments"></i></div>
+        <h3>Innovorix Communications</h3>
+        <div class="div-sub">PR &amp; Authority</div>
+        <ul>
+          <li>PR &amp; Press Releases</li>
+          <li>Online News &amp; Blogs</li>
+          <li>Brand Strategy</li>
+          <li>Reputation Management</li>
+        </ul>
+      </div>
+      <div class="division-card fade-in delay-3">
+        <span class="division-badge">Division 03</span>
+        <div class="division-d-icon"><i class="fas fa-laptop-code"></i></div>
+        <h3>Innovorix Systems</h3>
+        <div class="div-sub">Web &amp; Technology</div>
+        <ul>
+          <li>Web Development</li>
+          <li>App Development</li>
+          <li>Software Solutions</li>
+          <li>Automation Systems</li>
+        </ul>
+      </div>
+    </div>
+    <p class="divisions-tagline fade-in">
+      <span>Engineering Visibility</span> &nbsp;•&nbsp;
+      <span>Building Authority</span> &nbsp;•&nbsp;
+      <span>Powering Digital Systems</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROCESS SECTION
+============================================================ -->
+<section id="process">
+  <div class="container">
+    <div class="process-header fade-in" style="margin-bottom:60px;">
+      <span class="section-label">How It Works</span>
+      <h2 class="section-title">Our Simple <span style="color:var(--cyan2)">4-Step</span> Growth Process</h2>
+      <p class="section-sub" style="margin:0 auto;">We keep it simple, transparent and focused entirely on your business results.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step fade-in delay-1">
+        <div class="step-num-wrap">
+          <span>🔍</span>
+          <div class="step-num">1</div>
+        </div>
+        <h4>Understand Your Business</h4>
+        <p>We deep-dive into your goals, challenges, target audience, and competitive landscape to build a solid foundation.</p>
+      </div>
+      <div class="process-step fade-in delay-2">
+        <div class="step-num-wrap">
+          <span>📈</span>
+          <div class="step-num">2</div>
+        </div>
+        <h4>Create Growth Strategy</h4>
+        <p>A tailored, multi-channel growth roadmap built specifically for your SME no cookie-cutter solutions.</p>
+      </div>
+      <div class="process-step fade-in delay-3">
+        <div class="step-num-wrap">
+          <span>🚀</span>
+          <div class="step-num">3</div>
+        </div>
+        <h4>Execute Campaigns</h4>
+        <p>We launch and manage campaigns across all relevant channels digital, traditional media, OOH and more.</p>
+      </div>
+      <div class="process-step fade-in delay-4">
+        <div class="step-num-wrap">
+          <span>📊</span>
+          <div class="step-num">4</div>
+        </div>
+        <h4>Optimize for Results</h4>
+        <p>Continuous monitoring, A/B testing and data-driven improvements to maximise your ROI over time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY CHOOSE US
+============================================================ -->
+<section id="why">
+  <div class="container">
+    <div class="why-header fade-in">
+      <span class="section-label">Why Innovorix</span>
+      <h2 class="section-title">Why <span class="cyan-text">500+ SMEs</span> Choose Innovorix</h2>
+      <p class="section-sub" style="margin:0 auto 50px;">We're not just another agency. We're a dedicated growth partner with a proven track record.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-in delay-1">
+        <div class="why-icon"><i class="fas fa-chart-bar"></i></div>
+        <div>
+          <h4>ROI-Driven Approach</h4>
+          <p>Every strategy is built around measurable returns. We track, report and optimise for your bottom line not vanity metrics.</p>
+        </div>
+      </div>
+      <div class="why-card fade-in delay-2">
+        <div class="why-icon"><i class="fas fa-store"></i></div>
+        <div>
+          <h4>Full-Service Agency (One Stop)</h4>
+          <p>From digital ads to billboards to websites and automation everything under one roof for seamless integration.</p>
+        </div>
+      </div>
+      <div class="why-card fade-in delay-3">
+        <div class="why-icon"><i class="fas fa-mobile-alt"></i></div>
+        <div>
+          <h4>Mobile-First Strategies</h4>
+          <p>All our campaigns and platforms are optimised for mobile users where your Nigerian SME audience actually lives.</p>
+        </div>
+      </div>
+      <div class="why-card fade-in delay-4">
+        <div class="why-icon"><i class="fas fa-tachometer-alt"></i></div>
+        <div>
+          <h4>Real-Time Reporting</h4>
+          <p>Full transparency with live dashboards and regular reporting so you always know where your investment stands.</p>
+        </div>
+      </div>
+      <div class="why-card fade-in delay-5">
+        <div class="why-icon"><i class="fab fa-whatsapp"></i></div>
+        <div>
+          <h4>WhatsApp-First Support</h4>
+          <p>Direct, fast communication via WhatsApp your preferred channel for updates, approvals and campaign queries.</p>
+        </div>
+      </div>
+      <div class="why-card fade-in delay-6">
+        <div class="why-icon"><i class="fas fa-award"></i></div>
+        <div>
+          <h4>Proven SME Expertise</h4>
+          <p>500+ SMEs across Nigeria. We understand the unique challenges of growing a small business in today's market.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS
+============================================================ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="testimonials-header fade-in" style="margin-bottom:50px;">
+      <span class="section-label">Social Proof</span>
+      <h2 class="section-title">What Our <span style="color:var(--cyan2)">Clients Say</span></h2>
+      <p class="section-sub" style="margin:0 auto;">Real results from real SME owners who trusted Innovorix with their growth.</p>
+    </div>
+    <div class="testimonials-slider fade-in">
+      <div class="testimonials-track" id="testimonialTrack">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">Working with Innovorix completely transformed our digital strategy. We now reach more customers with less ad spend.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">BA</div>
+            <div>
+              <div class="author-name">Bello Oluwatosin Aliu</div>
+              <div class="author-role">Managing Director, Kharrl Tech Engineering</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">Innovorix didn't just build us a website they built us a revenue engine.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MG</div>
+            <div>
+              <div class="author-name">Michael Godfrey</div>
+              <div class="author-role">Sales Executive, CEM Technology Services</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">Their data-driven approach gave us clarity we never had before. Our campaigns are sharper, smarter, and more effective.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AA</div>
+            <div>
+              <div class="author-name">Adewale Akin</div>
+              <div class="author-role">Marketing Director, OsCosmos Global</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">Innovorix's innovation mindset inspired our whole team to embrace digital transformation.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">OA</div>
+            <div>
+              <div class="author-name">Oyindamola Akinsola</div>
+              <div class="author-role">Managing Director, Pure Gem</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">They helped us reimagine our brand story and connect with our audience in new ways.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AL</div>
+            <div>
+              <div class="author-name">Adetayo Lawal</div>
+              <div class="author-role">Managing Director, Leaddso Engineering &amp; Technical Services</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-nav">
+      <button class="slider-btn" id="prevBtn" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+      <button class="slider-btn" id="nextBtn" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="slider-dots" id="sliderDots">
+      <div class="dot active" data-index="0"></div>
+      <div class="dot" data-index="1"></div>
+      <div class="dot" data-index="2"></div>
+      <div class="dot" data-index="3"></div>
+      <div class="dot" data-index="4"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     APP SECTION
+============================================================ -->
+<section id="app">
+  <div class="container">
+    <div class="app-grid">
+      <div class="app-mockup fade-left">
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="phone-logo">Innovorix</div>
+            <div class="phone-header">Campaign Dashboard</div>
+            <div class="phone-stat-row">
+              <div class="phone-stat-box">
+                <div class="phone-stat-num">1.2K</div>
+                <div class="phone-stat-lbl">Leads</div>
+              </div>
+              <div class="phone-stat-box">
+                <div class="phone-stat-num">84%</div>
+                <div class="phone-stat-lbl">ROI</div>
+              </div>
+            </div>
+            <div class="phone-bar-wrap">
+              <div class="phone-bar-lbl">Social Media</div>
+              <div class="phone-bar-track"><div class="phone-bar-fill" style="width:78%"></div></div>
+              <div class="phone-bar-lbl">Google Ads</div>
+              <div class="phone-bar-track"><div class="phone-bar-fill" style="width:62%"></div></div>
+              <div class="phone-bar-lbl">OOH Reach</div>
+              <div class="phone-bar-track"><div class="phone-bar-fill" style="width:90%"></div></div>
+            </div>
+            <div class="phone-menu">
+              <div class="phone-menu-item active"><i class="fas fa-chart-pie"></i><span>Stats</span></div>
+              <div class="phone-menu-item"><i class="fas fa-plus-circle"></i><span>Request</span></div>
+              <div class="phone-menu-item"><i class="fas fa-comment"></i><span>Chat</span></div>
+              <div class="phone-menu-item"><i class="fas fa-user"></i><span>Account</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="app-content fade-right">
+        <span class="section-label">Client App</span>
+        <h2 class="section-title">Manage Your Growth <span class="cyan-text">On the Go</span></h2>
+        <p>Our upcoming client app puts the power of campaign management, performance analytics, and direct agency communication right in your pocket. Built for the busy SME owner.</p>
+        <div class="app-badge"><i class="fas fa-clock"></i> Coming Soon — Join the Waitlist</div>
+        <div class="app-features">
+          <div class="app-feat"><div class="app-feat-icon"><i class="fas fa-chart-pie"></i></div><span>Campaign Dashboard with real-time performance overview</span></div>
+          <div class="app-feat"><div class="app-feat-icon"><i class="fas fa-clipboard-list"></i></div><span>Easy Service Requests launch new campaigns in minutes</span></div>
+          <div class="app-feat"><div class="app-feat-icon"><i class="fas fa-chart-line"></i></div><span>Basic Analytics &amp; Ad Performance tracking</span></div>
+          <div class="app-feat"><div class="app-feat-icon"><i class="fas fa-bell"></i></div><span>Real-Time Updates &amp; milestone notifications</span></div>
+          <div class="app-feat"><div class="app-feat-icon"><i class="fas fa-comments"></i></div><span>Direct Chat Support with your dedicated growth team</span></div>
+          <div class="app-feat"><div class="app-feat-icon"><i class="fas fa-lock"></i></div><span>Secure Client Login &amp; data protection</span></div>
+        </div>
+        <a href="https://wa.me/2347026650078?text=Hi%20Innovorix!%20I'd%20like%20to%20join%20the%20waitlist%20for%20the%20client%20app." target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fab fa-whatsapp"></i> Join the Waitlist
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FINAL CTA
+============================================================ -->
+<section id="cta-final">
+  <div class="cta-glow"></div>
+  <div class="container">
+    <div class="cta-content fade-in">
+      <span class="section-label">Let's Work Together</span>
+      <h2 class="cta-final-h2">Ready to <span>Grow Your Business?</span></h2>
+      <p class="cta-final-sub">Let's build your growth strategy today free consultation, no obligations, no pressure.</p>
+      <div class="cta-btns">
+        <a href="https://wa.me/2347026650078?text=Hi%20Innovorix!%20I'd%20like%20a%20free%20consultation%20to%20grow%20my%20business." target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+        <a href="mailto:in@innovorix.com" class="btn btn-outline">
+          <i class="fas fa-envelope"></i> Send Us an Email
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT SECTION
+============================================================ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-header fade-in">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title">Let's Start Your <span class="cyan-text">Growth Journey</span></h2>
+      <p class="section-sub" style="margin:0 auto;">Fill in the form or reach us directly we respond within 24 hours.</p>
+    </div>
+    <div class="contact-grid">
+      <!-- Form -->
+      <div class="contact-form-wrap fade-left">
+        <h3 style="color:#fff; font-size:1.2rem; margin-bottom:24px;">Send Us a Message</h3>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Full Name *</label>
+              <input type="text" id="fname" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="fbiz">Business Name *</label>
+              <input type="text" id="fbiz" name="business" placeholder="Your business name" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="femail">Email Address *</label>
+              <input type="email" id="femail" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="fphone">Phone Number *</label>
+              <input type="tel" id="fphone" name="phone" placeholder="+234 000 000 0000" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fservice">Service Interested In</label>
+            <select id="fservice" name="service">
+              <option value="">— Select a Service —</option>
+              <option value="digital-marketing">Digital Marketing</option>
+              <option value="ooh-advertising">OOH Advertising</option>
+              <option value="tv-radio">TV &amp; Radio Campaigns</option>
+              <option value="web-app">Web &amp; App Development</option>
+              <option value="branding">Branding &amp; Creative Design</option>
+              <option value="it-automation">IT Solutions &amp; Automation</option>
+              <option value="multiple">Multiple Services</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Your Message</label>
+            <textarea id="fmessage" name="message" placeholder="Tell us about your business and what you'd like to achieve..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle" style="margin-right:8px;"></i>
+            Message sent! We'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info fade-right">
+        <h3>Contact Information</h3>
+        <p>We're here to help you grow. Reach out through any of the channels below or visit our office in Ikoyi, Lagos.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="c-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h5>Office Address</h5>
+              <p>117, Alfred Rewane Road,<br />Ikoyi, Lagos State, Nigeria</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h5>Email Us</h5>
+              <a href="mailto:info@innovorixlimited.com">info@innovorixlimited.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h5>Call / WhatsApp</h5>
+              <a href="tel:+2347026650078">+234 702 665 0078</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <h5>WhatsApp (Preferred)</h5>
+              <a href="https://wa.me/2347026650078" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-follow">
+          <h5>Follow Us</h5>
+          <div class="social-links">
+            <a href="https://www.instagram.com/innovorixltd/" target="_blank" rel="noopener" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://web.facebook.com/profile.php?id=61573901377313" target="_blank" rel="noopener" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://x.com/innovorix" target="_blank" rel="noopener" class="social-link" title="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.tiktok.com/@innovorix.limited" target="_blank" rel="noopener" class="social-link" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed — 117 Alfred Rewane Road, Ikoyi Lagos -->
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.7505869929374!2d3.4272936!3d6.4472153!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf53b9a41d9c7%3A0x123456789abcdef!2s117%20Alfred%20Rewane%20Rd%2C%20Ikoyi%2C%20Lagos%2C%20Nigeria!5e0!3m2!1sen!2sng!4v1700000000000!5m2!1sen!2sng"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Innovorix Limited Office Location — 117 Alfred Rewane Road, Ikoyi, Lagos">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="/innovorix logo.png" alt="Innovorix Limited" onerror="this.style.display='none'" />
+        </div>
+        <p>Your results-driven growth partner combining digital marketing, advertising, technology and automation to scale your SME.</p>
+        <div class="footer-tagline">Resonating Technology</div>
+        <div class="footer-social" style="margin-top:20px;">
+          <a href="https://www.instagram.com/innovorixltd/" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://web.facebook.com/profile.php?id=61573901377313" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://x.com/innovorix" target="_blank" rel="noopener" title="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://www.tiktok.com/@innovorix.limited" target="_blank" rel="noopener" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="https://wa.me/2347026650078" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#divisions">Our Divisions</a></li>
+          <li><a href="#process">How It Works</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="digital-marketing.html">Digital Marketing</a></li>
+          <li><a href="ooh-advertising.html">OOH Advertising</a></li>
+          <li><a href="tv-radio-campaigns.html">TV &amp; Radio</a></li>
+          <li><a href="web-app-development.html">Web &amp; App Dev</a></li>
+          <li><a href="branding-creative-design.html">Branding &amp; Design</a></li>
+          <li><a href="it-solutions-automation.html">IT &amp; Automation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+2347026650078"><i class="fas fa-phone" style="width:14px;"></i> +234 702 665 0078</a></li>
+          <li><a href="mailto:info@innovorixlimited.com"><i class="fas fa-envelope" style="width:14px;"></i> info@innovorixlimited.com</a></li>
+          <li><a href="https://wa.me/2347026650078" target="_blank" rel="noopener"><i class="fab fa-whatsapp" style="width:14px;"></i> WhatsApp Chat</a></li>
+          <li><a href="#contact" style="line-height:1.5;display:block;margin-top:4px;"><i class="fas fa-map-marker-alt" style="width:14px;"></i> 117 Alfred Rewane Rd, Ikoyi, Lagos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Innovorix Limited. All Rights Reserved.</p>
+      <p class="resonating">Resonating Technology</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/2347026650078?text=Hi%20Innovorix!%20I'd%20like%20to%20learn%20more%20about%20your%20services." class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <div class="pulse-ring"></div>
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- Scripts -->
+<script src="/js/script.js"></script>
+</body>
+</html>
